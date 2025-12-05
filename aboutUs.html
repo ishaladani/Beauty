@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn about Glow & Glam Beauty Parlor - Our story, mission, values, and the expert team behind your transformation.">
+    <title>About Us - Glow & Glam</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <header>
+        <nav>
+            <div class="logo">Glow & Glam</div>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutUs.html" class="active">About Us</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contactUs.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="hero-content" style="opacity: 1;">
+            <h1>Our Story</h1>
+            <p>Discover the passion and dedication behind Glow & Glam</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section>
+        <h2>Who We Are</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <h3>Welcome to Glow & Glam</h3>
+                <p>We are more than just a beauty parlor – we are a sanctuary where beauty meets artistry. Established
+                    in 2020, Glow & Glam was born from a passion to redefine the beauty experience.</p>
+                <p>Our founder, Maria Chen, envisioned a space where clients could escape the hustle of everyday life
+                    and indulge in treatments that not only enhance their appearance but also nurture their soul.</p>
+                <p>Today, we proudly serve over 2,500 happy clients with a team of 15+ certified professionals who share
+                    our commitment to excellence and innovation.</p>
+                <a href="contactUs.html" class="btn" style="margin-top: 1rem;">Get In Touch</a>
+            </div>
+            <div class="about-img">
+                <img src="images/hair.png" alt="Our Salon">
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Journey Timeline -->
+    <section>
+        <h2>Our Journey</h2>
+        <p class="section-subtitle">Milestones that shaped who we are today</p>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2020</div>
+                    <h3>The Beginning</h3>
+                    <p>Glow & Glam opened its doors with just 3 stylists and a dream to revolutionize beauty services.
+                    </p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2021</div>
+                    <h3>Growing Strong</h3>
+                    <p>Expanded our services to include spa treatments and nail art. Welcomed 5 new team members.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2022</div>
+                    <h3>Award Recognition</h3>
+                    <p>Received "Best Bridal Makeup" award from the Glamour City Beauty Association.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2023</div>
+                    <h3>Premium Expansion</h3>
+                    <p>Launched our VIP Lounge and partnered with 5 international beauty brands.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2024</div>
+                    <h3>New Horizons</h3>
+                    <p>Celebrating 2,500+ satisfied clients and planning our second location opening.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section>
+        <h2>Mission & Vision</h2>
+        <div class="about-container" style="gap: 2rem;">
+            <div class="value-card">
+                <div class="value-icon"><i class="fas fa-bullseye"></i></div>
+                <h3>Our Mission</h3>
+                <p>To empower individuals by enhancing their natural beauty through exceptional services, premium
+                    products, and personalized care that leaves a lasting impression.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon"><i class="fas fa-eye"></i></div>
+                <h3>Our Vision</h3>
+                <p>To be the leading beauty destination in the city, known for innovation, artistry, and creating
+                    transformative experiences that celebrate every client's unique beauty.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section>
+        <h2>Our Core Values</h2>
+        <p class="section-subtitle">The principles that guide everything we do</p>
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon"><i class="fas fa-award"></i></div>
+                <h3>Excellence</h3>
+                <p>We strive for perfection in every treatment, ensuring each client receives the highest quality
+                    service.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon"><i class="fas fa-handshake"></i></div>
+                <h3>Trust</h3>
+                <p>Building lasting relationships through transparency, honesty, and consistent delivery of our
+                    promises.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
+                <h3>Innovation</h3>
+                <p>Staying ahead with the latest trends, techniques, and technologies in the beauty industry.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon"><i class="fas fa-heart"></i></div>
+                <h3>Care</h3>
+                <p>Treating every client like family, with personalized attention and genuine concern for their
+                    wellbeing.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team">
+        <h2>The Artists Behind Your Beauty</h2>
+        <p class="section-subtitle">Meet our talented team of professionals</p>
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="images/makeup.png" alt="Maria Chen">
+                </div>
+                <div class="team-info">
+                    <h3>Maria Chen</h3>
+                    <p class="role">Founder & Creative Director</p>
+                    <p>With 15 years in the industry, Maria brings vision and excellence to every aspect of Glow & Glam.
+                    </p>
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="images/hair.png" alt="James Wilson">
+                </div>
+                <div class="team-info">
+                    <h3>James Wilson</h3>
+                    <p class="role">Master Colorist</p>
+                    <p>Award-winning colorist specializing in balayage and corrective color transformations.</p>
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="images/nails.png" alt="Sofia Martinez">
+                </div>
+                <div class="team-info">
+                    <h3>Sofia Martinez</h3>
+                    <p class="role">Nail Art Director</p>
+                    <p>Known for creating intricate, Instagram-worthy nail designs that tell a story.</p>
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="images/makeup.png" alt="Dr. Priya Singh">
+                </div>
+                <div class="team-info">
+                    <h3>Dr. Priya Singh</h3>
+                    <p class="role">Skincare Specialist</p>
+                    <p>Certified dermatologist ensuring every facial treatment is scientifically backed.</p>
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="offer-banner">
+        <h2>Ready to Experience the Glow?</h2>
+        <p>Book your first appointment and see the difference for yourself.</p>
+        <a href="contactUs.html" class="btn" style="background: #fff; color: #0a192f;">Book Now</a>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="logo" style="margin-bottom: 1rem;">Glow & Glam</div>
+                    <p>Transforming beauty since 2020. Experience luxury beauty services that make you feel confident
+                        and radiant.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="aboutUs.html">About Us</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contactUs.html">Contact Us</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Our Services</h4>
+                    <a href="#">Bridal Makeup</a>
+                    <a href="#">Hair Styling</a>
+                    <a href="#">Nail Art</a>
+                    <a href="#">Spa & Wellness</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--primary-color); margin-right: 8px;"></i>123
+                        Beauty Lane, Glamour City</p>
+                    <p><i class="fas fa-phone" style="color: var(--primary-color); margin-right: 8px;"></i>+1 (555)
+                        123-4567</p>
+                    <p><i class="fas fa-envelope"
+                            style="color: var(--primary-color); margin-right: 8px;"></i>info@glowandglam.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Glow & Glam Beauty Parlor. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

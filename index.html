@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Glow & Glam - Premium Beauty Parlor offering luxury makeup, hair styling, nail art, and spa treatments. Book your appointment today!">
+    <title>Glow & Glam - Premium Beauty Parlor</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Three.js for 3D effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <!-- Loading Overlay -->
+    <div class="loading-overlay">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Three.js Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <header>
+        <nav>
+            <div class="logo">Glow & Glam</div>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="aboutUs.html">About Us</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contactUs.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <!-- Floating decorative elements -->
+        <div class="floating-element diamond"></div>
+        <div class="floating-element diamond"></div>
+        <div class="floating-element diamond"></div>
+
+        <div class="hero-content">
+            <h1>Redefine Your <span>Elegance</span></h1>
+            <p>Step into a world of luxury and relaxation. Our expert stylists are here to bring out your inner radiance
+                with premium treatments that transform and inspire.</p>
+            <a href="contactUs.html" class="btn">Book Your Appointment</a>
+        </div>
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number" data-target="2500" data-suffix="+">0</div>
+                <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="4" data-suffix="+">0</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="50" data-suffix="+">0</div>
+                <div class="stat-label">Services Offered</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="15" data-suffix="">0</div>
+                <div class="stat-label">Expert Stylists</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features">
+        <h2 class="animate-on-scroll">Why Choose Us</h2>
+        <p class="section-subtitle">Experience the difference with our premium services</p>
+        <div class="features-grid">
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                <h3>Premium Products</h3>
+                <p>We use only the finest, dermatologically tested international brands for your skin and hair. Every
+                    product is carefully selected for quality and safety.</p>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon"><i class="fas fa-user-tie"></i></div>
+                <h3>Expert Stylists</h3>
+                <p>Our team consists of certified professionals with years of experience in the fashion industry. They
+                    stay updated with the latest trends and techniques.</p>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon"><i class="fas fa-spa"></i></div>
+                <h3>Relaxing Ambience</h3>
+                <p>Escape the city noise in our serene, luxury environment designed for your ultimate comfort. Every
+                    visit feels like a retreat.</p>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                <h3>Flexible Timing</h3>
+                <p>We understand your busy schedule. That's why we offer flexible appointment times, including early
+                    mornings and late evenings.</p>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                <h3>Personalized Care</h3>
+                <p>Every client is unique. We provide customized treatments tailored to your specific needs, skin type,
+                    and personal preferences.</p>
+            </div>
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Hygiene First</h3>
+                <p>Your safety is our priority. We maintain the highest standards of cleanliness and use sterilized
+                    equipment for every service.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2 class="animate-on-scroll">Our Signature Services</h2>
+        <p class="section-subtitle">Discover treatments that will leave you feeling renewed</p>
+        <div class="gallery-grid">
+            <div class="gallery-item animate-on-scroll">
+                <img src="images/makeup.png" alt="Makeup">
+                <div class="gallery-overlay">
+                    <span>Bridal & Party Makeup</span>
+                    <p>Transform your look for any occasion</p>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll">
+                <img src="images/hair.png" alt="Hair Styling">
+                <div class="gallery-overlay">
+                    <span>Advanced Hair Styling</span>
+                    <p>Cuts, colors, and treatments</p>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll">
+                <img src="images/nails.png" alt="Nail Art">
+                <div class="gallery-overlay">
+                    <span>Luxury Nail Art</span>
+                    <p>Express yourself with stunning nails</p>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="gallery.html" class="btn">View Full Gallery</a>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing">
+        <h2 class="animate-on-scroll">Our Packages</h2>
+        <p class="section-subtitle">Choose the perfect package for your needs</p>
+        <div class="pricing-grid">
+            <div class="pricing-card animate-on-scroll">
+                <h3>Basic Glow</h3>
+                <div class="pricing-price">$99<span>/session</span></div>
+                <div class="pricing-duration">Perfect for quick refresh</div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Basic Facial Treatment</li>
+                    <li><i class="fas fa-check"></i> Hair Wash & Style</li>
+                    <li><i class="fas fa-check"></i> Manicure OR Pedicure</li>
+                    <li><i class="fas fa-check"></i> Eyebrow Shaping</li>
+                    <li><i class="fas fa-check"></i> Complimentary Drink</li>
+                </ul>
+                <a href="contactUs.html" class="btn btn-secondary">Book Now</a>
+            </div>
+            <div class="pricing-card featured animate-on-scroll">
+                <div class="pricing-badge">Most Popular</div>
+                <h3>Premium Radiance</h3>
+                <div class="pricing-price">$199<span>/session</span></div>
+                <div class="pricing-duration">Complete beauty experience</div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Advanced Facial Treatment</li>
+                    <li><i class="fas fa-check"></i> Hair Cut & Deep Conditioning</li>
+                    <li><i class="fas fa-check"></i> Full Manicure & Pedicure</li>
+                    <li><i class="fas fa-check"></i> Professional Makeup</li>
+                    <li><i class="fas fa-check"></i> Shoulder Massage</li>
+                    <li><i class="fas fa-check"></i> Complimentary Refreshments</li>
+                </ul>
+                <a href="contactUs.html" class="btn">Book Now</a>
+            </div>
+            <div class="pricing-card animate-on-scroll">
+                <h3>Luxury Glamour</h3>
+                <div class="pricing-price">$349<span>/session</span></div>
+                <div class="pricing-duration">The ultimate indulgence</div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Signature Spa Facial</li>
+                    <li><i class="fas fa-check"></i> Hair Color & Treatment</li>
+                    <li><i class="fas fa-check"></i> Gel Manicure & Pedicure</li>
+                    <li><i class="fas fa-check"></i> HD Makeup Application</li>
+                    <li><i class="fas fa-check"></i> Full Body Massage (30 min)</li>
+                    <li><i class="fas fa-check"></i> Lash Extensions</li>
+                    <li><i class="fas fa-check"></i> VIP Lounge Access</li>
+                </ul>
+                <a href="contactUs.html" class="btn btn-secondary">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team">
+        <h2 class="animate-on-scroll">Meet Our Experts</h2>
+        <p class="section-subtitle">The talented artists behind your transformation</p>
+        <div class="team-grid">
+            <div class="team-card animate-on-scroll">
+                <div class="team-image">
+                    <img src="images/makeup.png" alt="Sophia Chen">
+                </div>
+                <div class="team-info">
+                    <h3>Sophia Chen</h3>
+                    <p class="role">Lead Makeup Artist</p>
+                    <p>Specializing in bridal and editorial makeup with 8+ years of experience.</p>
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card animate-on-scroll">
+                <div class="team-image">
+                    <img src="images/hair.png" alt="Marcus Rivera">
+                </div>
+                <div class="team-info">
+                    <h3>Marcus Rivera</h3>
+                    <p class="role">Senior Hair Stylist</p>
+                    <p>Expert in color correction and modern cutting techniques.</p>
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card animate-on-scroll">
+                <div class="team-image">
+                    <img src="images/nails.png" alt="Elena Kozlov">
+                </div>
+                <div class="team-info">
+                    <h3>Elena Kozlov</h3>
+                    <p class="role">Nail Art Specialist</p>
+                    <p>Creating intricate nail designs that are true works of art.</p>
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card animate-on-scroll">
+                <div class="team-image">
+                    <img src="images/makeup.png" alt="Aisha Patel">
+                </div>
+                <div class="team-info">
+                    <h3>Aisha Patel</h3>
+                    <p class="role">Spa & Skincare Expert</p>
+                    <p>Certified esthetician with a focus on holistic beauty treatments.</p>
+                    <div class="team-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="offer-banner animate-on-scroll">
+        <h2>Special Offer</h2>
+        <p>Get 20% OFF on your first Bridal Package booking!</p>
+        <p style="font-size: 1rem; opacity: 0.8; margin-bottom: 1.5rem;">Use code: FIRSTGLOW at checkout</p>
+        <a href="contactUs.html" class="btn" style="background: #fff; color: #0a192f;">Claim Offer</a>
+    </section>
+
+    <section class="testimonials-section">
+        <h2>Client Love</h2>
+        <p class="section-subtitle">What our clients say about us</p>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"Absolutely the best salon experience I've ever had. The staff is so
+                    professional and the makeup lasted all night! I felt like a celebrity at my wedding."</p>
+                <div class="client-info">
+                    <div class="client-avatar">SJ</div>
+                    <div>
+                        <p class="client-name">Sarah Johnson</p>
+                        <p class="client-role">Bride</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"I love my new hair color! They really listened to what I wanted and the
+                    result is stunning. Marcus is a true artist with colors."</p>
+                <div class="client-info">
+                    <div class="client-avatar">ER</div>
+                    <div>
+                        <p class="client-name">Emily Rodriguez</p>
+                        <p class="client-role">Regular Client</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">"The spa treatment was heavenly. Finally found a place that understands
+                    my sensitive skin. Highly recommend the Premium Radiance package!"</p>
+                <div class="client-info">
+                    <div class="client-avatar">JM</div>
+                    <div>
+                        <p class="client-name">Jessica Miller</p>
+                        <p class="client-role">VIP Member</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter animate-on-scroll">
+        <h2>Stay Updated</h2>
+        <p>Subscribe to our newsletter for the latest beauty tips, exclusive offers, and early access to new services.
+        </p>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="logo" style="margin-bottom: 1rem;">Glow & Glam</div>
+                    <p>Transforming beauty since 2020. Experience luxury beauty services that make you feel confident
+                        and radiant.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="aboutUs.html">About Us</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contactUs.html">Contact Us</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Our Services</h4>
+                    <a href="#">Bridal Makeup</a>
+                    <a href="#">Hair Styling</a>
+                    <a href="#">Nail Art</a>
+                    <a href="#">Spa & Wellness</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--primary-color); margin-right: 8px;"></i>123
+                        Beauty Lane, Glamour City</p>
+                    <p><i class="fas fa-phone" style="color: var(--primary-color); margin-right: 8px;"></i>+1 (555)
+                        123-4567</p>
+                    <p><i class="fas fa-envelope"
+                            style="color: var(--primary-color); margin-right: 8px;"></i>info@glowandglam.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Glow & Glam Beauty Parlor. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
